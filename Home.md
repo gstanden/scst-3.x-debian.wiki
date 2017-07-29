@@ -5,7 +5,9 @@ Welcome to the scst-3.x-debian wiki!
 As Ubuntu install user (i.e. user with "sudo" privileges) do the following:
 
 > cd ~/Downloads
+
 > svn checkout svn://svn.code.sf.net/p/scst/svn/trunk scst-latest
+
 sudo rm -rf /usr/src/scst-3.3.0/
 sudo rm -rf /var/lib/dkms/scst/3.3.0/dsc/
 sudo mkdir -p /usr/src/scst-3.3.0/
