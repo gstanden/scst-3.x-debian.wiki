@@ -81,22 +81,41 @@ Change Directory one level up and inspect new packages as shown below.
 Sizes of the Packages Approximate Expected Sizes as shown below.
 
 > ubuntu@zesty-dkms:/usr/src$ ls -lrt *.deb
+
 > -rw-r--r-- 1 root root  65606 Jul 28 22:58 iscsi-scst_3.3.0_amd64.deb
+
 > -rw-r--r-- 1 root root  32564 Jul 28 22:58 scst-fileio-tgt_3.3.0_amd64.deb
+
 > -rw-r--r-- 1 root root  47780 Jul 28 22:58 scstadmin_3.3.0_amd64.deb
+
 > -rw-r--r-- 1 root root 758162 Jul 28 22:58 scst-dkms_3.3.0_amd64.deb
+
 > ubuntu@zesty-dkms:/usr/src$ 
 
+Set ScstRelease Variable as shown below.
+
 > ScstRelease=3.3.0
+
 > echo $ScstRelease
-> sudo dpkg -D2 -i /usr/src/scst-dkms_"$ScstRelease"_amd64.deb
+
+Remove SCST from DKMS as shown below.
+
 > sudo dkms remove scst/3.3.0 --all
-> sudo dkms status | grep scst
+
 > sudo rm -rf /var/lib/dkms/scst
+
+Install the SCST DKMS Packages as shown below (IN THIS ORDER - ORDER MATTERS!)
+
 > sudo dpkg -D2 -i /usr/src/scst-dkms_"$ScstRelease"_amd64.deb
+
 > sudo dpkg -D2 -i /usr/src/iscsi-scst_"$ScstRelease"_amd64.deb
+
 > sudo dpkg -D2 -i /usr/src/scstadmin_"$ScstRelease"_amd64.deb
+
 > sudo dpkg -D2 -i /usr/src/scst-fileio-tgt_"$ScstRelease"_amd64.deb
+
+
+
 
 
 
