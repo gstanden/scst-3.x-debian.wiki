@@ -4,7 +4,7 @@ Welcome to the scst-3.x-debian wiki!
 
 Do all of these steps as the Ubuntu install user (i.e. user with "sudo" privileges).
 
-This is typically the user created when the OS was installed, but it can be any user with full "sudo" privileges.
+This is typically OS creation install user, but it can be any user with full "sudo" privileges.
 
 Don't use the actual "root" user.
 
