@@ -30,7 +30,7 @@ Download, unzip, and move-rename this scst-3.x-debian github archive as shown be
 
 > wget https://github.com/gstanden/scst-3.x-debian/archive/master.zip
 
-> unzip scst-3.x-debian.zip
+> unzip master.zip
 
 > mv scst-3.x-debian-master scst-3.3.0/debian
 
