@@ -10,7 +10,7 @@ Don't use the actual "root" user.
 
 Install Required Packages as shown below.
 
-sudo apt-get install subversion dkms quilt debhelper
+> sudo apt-get install subversion dkms quilt debhelper
 
 Download latest SCST source code as shown below.
 
