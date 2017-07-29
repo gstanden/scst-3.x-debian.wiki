@@ -2,6 +2,16 @@ Welcome to the scst-3.x-debian wiki!
 
 # Installation Steps
 
+TO USE THIS ARCHIVE TO SETUP SCST DKMS MODULES FOR UBUNTU 17.04 GO TO THIS LINK AND FOLLOW THE INSTRUCTIONS THERE:
+
+https://sites.google.com/site/nandydandyoracle/scst/scst-debian-dkms-package-build-from-source-ubuntu-17-04
+
+Below are some manual steps but DON'T use them - USE THE SCRIPT AND WEBPAGE REFERENCED ABOVE.  
+
+The install.sh.v2 script will pull the archive from this github and take care of the entire install automatically.
+
+THESE STEPS ARE JUST FOR REFERENCE BELOW.
+
 Do all of these steps as the Ubuntu install user (i.e. user with "sudo" privileges).
 
 This is typically OS creation install user, but it can be any user with full "sudo" privileges.
