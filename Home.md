@@ -14,7 +14,9 @@ Download latest SCST source code as shown below.
 
 > svn checkout svn://svn.code.sf.net/p/scst/svn/trunk scst-latest
 
-Determine the version of the latest SCST source code and rename scst-latest to correct version as shown below.
+Determine the version of the latest SCST source code.
+
+Rename scst-latest to numeric version as shown below (just has to be numeric not actually accurate)
 
 > mv scst-latest scst-3.3.0
 
