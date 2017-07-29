@@ -16,7 +16,9 @@ Download latest SCST source code as shown below.
 
 Determine the version of the latest SCST source code.
 
-Rename scst-latest to numeric version as shown below (just has to be numeric not actually accurate)
+Rename scst-latest to numeric version as shown below 
+
+(just has to be numeric not necessarily accurate)
 
 > mv scst-latest scst-3.3.0
 
