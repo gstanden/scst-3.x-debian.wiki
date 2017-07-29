@@ -8,6 +8,10 @@ This is typically OS creation install user, but it can be any user with full "su
 
 Don't use the actual "root" user.
 
+Install Required Packages as shown below.
+
+sudo apt-get install subversion dkms quilt debhelper
+
 Download latest SCST source code as shown below.
 
 > cd ~/Downloads
